@@ -21,7 +21,7 @@ public class Feld {
 		this.direction = direction;
 	}
 
-	public boolean getBoese() {
+	public boolean isBoese() {
 		return boese;
 	}
 

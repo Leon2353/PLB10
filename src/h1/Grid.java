@@ -81,13 +81,13 @@ public class Grid {
 
 			for (int z = 0; z < gridArray[i].length; z++) {
 
-				if (gridArray[i][z].getIsAliveNextGen() == true) {
+				if (gridArray[i][z].isIsAliveNextGen() == true) {
 
 					gridArray[i][z].setAlive(true);
 
 				}
 
-				if (gridArray[i][z].getIsAliveNextGen() == false) {
+				if (gridArray[i][z].isIsAliveNextGen() == false) {
 
 					gridArray[i][z].setAlive(false);
 

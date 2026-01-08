@@ -98,7 +98,7 @@ public class Spielstein {
 
 			z = getBrett().getBrett()[getCurrentRow()][getCurrentCol()].getDirection();
 			
-			b = getBrett().getBrett()[getCurrentRow()][getCurrentCol()].getBoese();
+			b = getBrett().getBrett()[getCurrentRow()][getCurrentCol()].isBoese();
 
 			if (z == 'U') {
 

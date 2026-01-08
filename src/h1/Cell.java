@@ -23,7 +23,7 @@ public class Cell {
 
 	}
 
-	public boolean getAlive() {
+	public boolean isAlive() {
 
 		return alive;
 
@@ -35,7 +35,7 @@ public class Cell {
 
 	}
 
-	public boolean getIsAliveNextGen() {
+	public boolean isIsAliveNextGen() {
 
 		return isAliveNextGen;
 
